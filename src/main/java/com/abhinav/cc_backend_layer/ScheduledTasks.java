@@ -48,7 +48,7 @@ public class ScheduledTasks {
 		ccMasterService.dataBackup();
 	}
 
-	@Scheduled(cron = "0 0 23 1 * *", zone = "Asia/Kolkata")
+	@Scheduled(cron = "0 0 11 1 * *", zone = "Asia/Kolkata")
 	public void insertOnFirstEveryMonth() {
 		CCMaster ccMaster = new CCMaster();
 		CCMasterKey key = new CCMasterKey();
