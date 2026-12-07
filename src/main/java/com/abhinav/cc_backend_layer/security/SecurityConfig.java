@@ -49,6 +49,7 @@ public class SecurityConfig {
                 .requestMatchers("/cardNames").permitAll()
                 .requestMatchers("/api/fuel-logs/**").permitAll()
                 .requestMatchers("/api/pending-trips/**").permitAll()
+                .requestMatchers("/api/attendance/**").permitAll()
                 .anyRequest().authenticated()
             )
             .addFilterBefore(jwtAuthFilter, UsernamePasswordAuthenticationFilter.class);
